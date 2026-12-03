@@ -1,0 +1,28 @@
+{
+  "description": "Technical Writing Style gate: enforce zero Vale errors on Markdown edits and final assistant replies.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^(?:apply_patch|write_file|edit_file|Write|Edit)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<SKILL_DIR>/hooks/codex_writing_hook.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"<SKILL_DIR>/hooks/codex_writing_hook.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

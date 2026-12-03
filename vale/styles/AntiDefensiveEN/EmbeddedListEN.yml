@@ -1,0 +1,8 @@
+extends: existence
+message: "Check whether '%s' is an embedded list. Convert long run-in enumerations into a bulleted or numbered list for scannability."
+level: warning
+scope: ~table
+ignorecase: true
+nonword: true
+tokens:
+  - '(?:(?:[A-Za-z0-9_/-]+|\*+)(?: +(?:[A-Za-z0-9_/-]+|\*+)){0,3}, +){2,}(?:[A-Za-z0-9_/-]+|\*+)(?: +(?:[A-Za-z0-9_/-]+|\*+)){0,3},? +(?:and|or) +(?:[A-Za-z0-9_/-]+|\*+)(?: +(?:[A-Za-z0-9_/-]+|\*+)){0,3}'

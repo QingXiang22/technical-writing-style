@@ -1,0 +1,14 @@
+extends: existence
+message: "Remove zero-information filler '%s'. State the scope, risk, or action directly."
+level: error
+ignorecase: true
+tokens:
+  - for reference only
+  - hope this helps
+  - great question
+  - let's dive into
+  - it is worth noting that
+  - it's worth noting that
+  - 'to be clear,'
+  - needless to say
+  - at the end of the day

@@ -1,0 +1,15 @@
+API
+CLI
+Codex
+CI
+dry-run
+JSON
+Markdown
+P95
+P99
+PR
+RFC
+SOP
+UTF-8
+Vale
+YAML

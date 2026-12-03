@@ -1,0 +1,11 @@
+extends: existence
+message: "Remove stacked hedge '%s'. Keep one accurate qualifier supported by evidence."
+level: error
+ignorecase: true
+tokens:
+  - may potentially
+  - could possibly
+  - might perhaps
+  - may possibly
+  - could potentially
+  - somewhat limited

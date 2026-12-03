@@ -1,0 +1,13 @@
+extends: existence
+message: "Check whether '%s' is defensive framing. State positive scope directly unless expressing a real technical boundary."
+level: warning
+ignorecase: true
+tokens:
+  - this does not claim
+  - we do not claim
+  - we do not attempt to
+  - this is not to say
+  - this should not be taken to mean
+  - rather than arguing
+  - under certain conditions
+  - cannot guarantee

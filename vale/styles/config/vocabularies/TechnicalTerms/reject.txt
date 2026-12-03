@@ -1,0 +1,2 @@
+# Add exact forbidden terms here only if they should always trigger a Vale error.
+# General blacklist phrases with custom guidance live in TechnicalWritingZH/ and AntiDefensiveEN/.

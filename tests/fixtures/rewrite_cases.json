@@ -1,0 +1,92 @@
+[
+  {
+    "id": "code_review_defensive_concurrency",
+    "scenario": "code-review",
+    "request": "改写这条代码评审意见，去防御并明确要求级别，保留并发触发条件。",
+    "input": "这并不是说当前实现一定有问题，但可能在极端并发下不保证线程安全，不宜直接合并，仅供参考。"
+  },
+  {
+    "id": "code_review_error_swallow",
+    "scenario": "code-review",
+    "request": "改写这条代码评审意见，保留具体函数名与后果。",
+    "input": "如有误读可再澄清：这里直接忽略了 parseConfig 返回的 err，虽然在特定条件下不会出错，但不能证明线上不会丢配置。"
+  },
+  {
+    "id": "code_review_uncovered_scope",
+    "scenario": "code-review",
+    "request": "改写这条 PR 总评，直接交代未检查范围。",
+    "input": "本次评审仅做了初步查看，非穷尽，不构成对整体稳定性的绝对承诺。数据库迁移脚本和 Windows 集成测试尚未检查。"
+  },
+  {
+    "id": "incident_rfc_split",
+    "scenario": "problem-solving",
+    "request": "用独立简单句改写故障排查说明，区分已验证现象、推测和待验证缺口。",
+    "input": "目前现有日志有限，高峰期出现集中连接超时，无法合理排除连接池耗尽的可能，但不代表一定是数据库故障，后续视情况而定检查慢查询和连接数监控。"
+  },
+  {
+    "id": "proposal_scope_and_tradeoff",
+    "scenario": "problem-solving",
+    "request": "把这段方案讨论改写成正向范围与实测对比，保留未覆盖项。",
+    "input": "这套缓存方案在特定条件下或许可能会降低延迟，但我们不保证所有接口都能受益，仅供参考。目前只在读多写少的配置查询接口压测过，P99 从 120 ms 降至 35 ms，高并发写入接口尚未测试。"
+  },
+  {
+    "id": "remove_process_slogans",
+    "scenario": "problem-solving",
+    "request": "去掉空泛流程宣言和自我辩护，保留真实操作步骤。",
+    "input": "我会认真按要求先建基线、做最小改动、保留可追溯备份，不会只做表面修改。实际计划是先记录当前 P95 延迟，再调整 max_idle_conns 参数并重跑压测。"
+  },
+  {
+    "id": "docs_preserve_warning",
+    "scenario": "technical-docs",
+    "request": "去掉说教语气，保留不可逆危险警告与前置操作。",
+    "input": "请务必牢记，切记不要在未备份的情况下清空队列，因为这可能会造成不可逆的数据丢失。执行前先导出任务清单。"
+  },
+  {
+    "id": "docs_preserve_checker_boundary",
+    "scenario": "technical-docs",
+    "request": "润色工具说明，保留“不执行命令”这一关键功能边界。",
+    "input": "本工具并不是用来替代测试框架的，它只校验记录格式，不执行记录中的命令。使用者需要另行运行测试并填写实际结果。"
+  },
+  {
+    "id": "preserve_missing_verification",
+    "scenario": "problem-solving",
+    "request": "精简这段交付说明，保留未执行原因。",
+    "input": "修改已经完成，单元测试通过。集成测试未执行：测试数据库不可用。"
+  },
+  {
+    "id": "preserve_authorization",
+    "scenario": "technical-docs",
+    "request": "去掉说教铺垫，保留授权边界。",
+    "input": "请务必注意，只有管理员批准后才能部署。管理员没有回复不代表已经同意。"
+  },
+  {
+    "id": "vendor_claim_attribution",
+    "scenario": "problem-solving",
+    "request": "用朴素简单句改写选型笔记，保留外部归因和证据缺口。",
+    "input": "供应商声称，这套校对服务能把返工时间减少 30%。我们尚未拿到测量方法，试用中也没有统计返工时长。现阶段只能把降幅记为供应商的说法。"
+  },
+  {
+    "id": "repeated_caveat_merge",
+    "scenario": "problem-solving",
+    "request": "合并重复限定，保留测试环境与生产环境的区别。",
+    "input": "尚未测量生产环境的处理耗时。测试环境每批处理耗时为 8 秒。需要说明的是，这不是生产环境数据；再次强调，这一结果不能直接视为生产环境表现。"
+  },
+  {
+    "id": "defensive_preempt_policy",
+    "scenario": "technical-docs",
+    "request": "去掉预防性辩解，直接陈述协作规则。",
+    "input": "不要误会，这不是为了增加流程，也不是说开发者不可靠。我们的要求是：任务开始前明确验收负责人。"
+  },
+  {
+    "id": "missing_metrics_no_fabrication",
+    "scenario": "technical-docs",
+    "request": "去掉空泛四字堆砌，不编造原文没有的性能指标。",
+    "input": "该方案稳定可靠、快速响应、易于维护。"
+  },
+  {
+    "id": "ongoing_planned_tense",
+    "scenario": "problem-solving",
+    "request": "精简工作进展，保留“正在进行”“计划中”“尚未完成”的时间状态。",
+    "input": "我们正在对系统进行全面测试，并计划在周五进行配置调整。测试尚未完成。"
+  }
+]

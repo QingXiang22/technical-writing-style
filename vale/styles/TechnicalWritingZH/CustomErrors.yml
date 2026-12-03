@@ -1,0 +1,9 @@
+# 自定义中文 error 词表：每条写明「词条或正则: 理由」，命中即阻断交付并把理由直接传给 LLM。
+# 新增词条时将下方 swap: {} 改为键值对，例如：
+# swap:
+#   赋能: 空泛商业套话，直接删去并改写具体动作。
+extends: substitution
+message: '%s'
+level: error
+nonword: true
+swap: {}

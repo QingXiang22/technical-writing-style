@@ -1,0 +1,7 @@
+extends: existence
+message: '检查「%s」是否为行内嵌入式列表。并列项较多时改为项目列表或精简概括；确属紧凑短词组时保留。'
+level: warning
+scope: ~table
+nonword: true
+tokens:
+  - '[^。！？；，,：:（）()「」『』《》“”\r\n、]{1,40}(?:、[^。！？；，,：:（）()「」『』《》“”\r\n、]{1,40}){2,}'

@@ -1,0 +1,13 @@
+extends: existence
+message: '检查「%s」是否为空泛流程口号。删去与当前任务无关的预告，换成具体检查对象、命令和实测结果。'
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - 先建基线
+  - 做最小改动
+  - 可追溯备份
+  - 跑全量检查
+  - '建立[^。！？；!?;\r\n]{0,6}门禁'
+  - '做一次[^。！？；!?;\r\n]{0,4}冒烟'
+  - 验收矩阵
